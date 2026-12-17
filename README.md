@@ -86,6 +86,9 @@
 	- 깨어서 풀고 잠들어 추상화하며 꿈꾸어 익히는 프로그램 학습기
 	- 2023년, 인용수 400
 #### 5) 논리규칙 학습
+- [TREPAN: Extracting Tree-Structured Representations of Trained Networks](Extracting%20Tree-Structured%20Representations%20of%20Trained%20Networks.md)
+	- 신경망에 질의하여 의사결정나무로 옮기기
+	- 1995년, 인용수 1381
 - [OptNet - Differentiable Optimization as a Layer in Neural Networks](./2.%20Neurosymbolic%20AI/OptNet%20-%20Differentiable%20Optimization%20as%20a%20Layer%20in%20Neural%20Networks.md)
 	- 제약 최적화 문제를 신경망의 한 층으로 넣고 규칙을 제약으로 학습하기
 	- 2017년, 인용수 1923
@@ -230,9 +233,6 @@
 - Ontology Reasoning with Deep Neural Networks
 	- 2021년, 인용수 173
 
-- Extracting Tree-Structured Representations of Trained Networks
-	- 논리규칙 습득으로 볼 수 있을까?
-	- 1995년, 인용수 1381
 - Extracting refined rules from knowledge based neural networks
 	- 1993년, 인용수 1142
 - Differentiable learning of logical rules for knowledge base reasoning
